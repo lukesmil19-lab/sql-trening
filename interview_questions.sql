@@ -9,3 +9,10 @@ SELECT * FROM Zakaznici_Archiv;
 SELECT TOP 10 *
 FROM Zakaznici
 ORDER BY Obrat DESC;
+
+-- INNER JOIN
+
+SELECT *
+FROM Orders o
+INNER JOIN Customers c
+    ON o.CustomerID = c.CustomerID;
